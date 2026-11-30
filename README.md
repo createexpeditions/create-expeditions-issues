@@ -4,7 +4,7 @@ This is where you can report bugs and suggest ideas for **Create: Expeditions**.
 
 ## Reporting a bug
 
-1. Check the [Issues tab](../../issues)to see if someone already reported it.
+1. Check the [Issues tab](../../issues) to see if someone already reported it.
 2. Click **Issues → New issue**.
 3. Please include:
    - Create Expeditions version
