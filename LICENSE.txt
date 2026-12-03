@@ -1,0 +1,22 @@
+Create Expeditions License
+Copyright (c) 2026 Quinn White. All rights reserved, except as allowed below.
+
+You MAY:
+  - Download and play the mod.
+  - Include the unmodified mod in any modpack, private or published (on CurseForge, Modrinth or
+    elsewhere). No need to ask. A published modpack must link to an official download page or use
+    the platform's own download.
+  - Make videos, streams and screenshots of the mod, and earn money from them.
+  - Read the source code to learn from it or to make your own mod work alongside this one.
+
+You may NOT:
+  - Re-upload the mod's files (the .jar or any part of it) anywhere, including other download sites.
+  - Publish a changed version of the mod, or reuse its code, textures, models or sounds in another project,
+    without written permission from Quinn White.
+  - Claim the mod, or any part of it, as your own.
+  - Sell the mod or put it behind a paywall.
+
+The mod is provided "as is", without any warranty. Quinn White is not responsible for any damage to worlds
+or saves. Make backups.
+
+To ask for permission, contact Quinn White on the mod's CurseForge or Modrinth page.
